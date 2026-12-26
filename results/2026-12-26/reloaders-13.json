@@ -1,0 +1,101 @@
+[
+ {
+  "setup": "tsx watch, 24.24.0",
+  "round": 1,
+  "edits": [
+   {
+    "ms": 689,
+    "landed": null,
+    "listening": 679
+   },
+   {
+    "ms": 686,
+    "landed": null,
+    "listening": 678
+   },
+   {
+    "ms": null,
+    "landed": null,
+    "listening": null
+   },
+   {
+    "ms": null,
+    "landed": null,
+    "listening": null
+   },
+   {
+    "ms": null,
+    "landed": null,
+    "listening": null
+   }
+  ],
+  "syncs": 5,
+  "file": "export const message = 'v5';"
+ },
+ {
+  "setup": "tsx watch, 24.24.0",
+  "round": 2,
+  "edits": [
+   {
+    "ms": 694,
+    "landed": null,
+    "listening": 687
+   },
+   {
+    "ms": 687,
+    "landed": null,
+    "listening": 677
+   },
+   {
+    "ms": null,
+    "landed": null,
+    "listening": null
+   },
+   {
+    "ms": null,
+    "landed": null,
+    "listening": null
+   },
+   {
+    "ms": null,
+    "landed": null,
+    "listening": null
+   }
+  ],
+  "syncs": 5,
+  "file": "export const message = 'v5';"
+ },
+ {
+  "setup": "tsx watch, 24.24.0",
+  "round": 3,
+  "edits": [
+   {
+    "ms": 702,
+    "landed": null,
+    "listening": 689
+   },
+   {
+    "ms": 685,
+    "landed": null,
+    "listening": 679
+   },
+   {
+    "ms": null,
+    "landed": null,
+    "listening": null
+   },
+   {
+    "ms": null,
+    "landed": null,
+    "listening": null
+   },
+   {
+    "ms": null,
+    "landed": null,
+    "listening": null
+   }
+  ],
+  "syncs": 5,
+  "file": "export const message = 'v5';"
+ }
+]

@@ -1,0 +1,19 @@
+# #region fixed
+services:
+  api:
+    build: .
+    init: true
+    command: node --watch src/server.js
+    ports: ["${PORT:-3000}:3000"]
+    develop:
+      watch:
+        - action: sync
+          path: ./src
+          target: /app/src
+          ignore:
+            - generated/
+        - action: rebuild
+          path: package.json
+        - action: rebuild
+          path: package-lock.json
+# #endregion

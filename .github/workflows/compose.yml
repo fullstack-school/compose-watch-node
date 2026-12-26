@@ -1,0 +1,59 @@
+# The five failures and their fixes on real Docker Compose, then the measurements. No job here writes to the repo.
+name: compose
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  failures:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        file: [node-watch, bind-mount, ignore, non-root, package-json]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+      - run: npm ci
+      - run: bash scripts/install-compose.sh
+      - run: node --test --test-concurrency=1 --test-reporter=spec test/compose/${{ matrix.file }}.test.ts
+  # One machine for every timed setup: their times are compared with each other.
+  timed:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+      - run: npm ci
+      - run: bash scripts/install-compose.sh
+      - run: node scripts/measure.ts timed 0 1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: results-timed
+          path: results/raw/
+  reloaders:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+      - run: npm ci
+      - run: bash scripts/install-compose.sh
+      - run: node scripts/measure.ts reloaders ${{ matrix.shard }} 15
+      - uses: actions/upload-artifact@v4
+        with:
+          name: results-reloaders-${{ matrix.shard }}
+          path: results/raw/

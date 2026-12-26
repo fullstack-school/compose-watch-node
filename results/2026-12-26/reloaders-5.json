@@ -1,0 +1,101 @@
+[
+ {
+  "setup": "node --watch, 26.11.1",
+  "round": 1,
+  "edits": [
+   {
+    "ms": 819,
+    "landed": null,
+    "listening": 811
+   },
+   {
+    "ms": 829,
+    "landed": null,
+    "listening": 819
+   },
+   {
+    "ms": 804,
+    "landed": null,
+    "listening": 795
+   },
+   {
+    "ms": 828,
+    "landed": null,
+    "listening": 820
+   },
+   {
+    "ms": 803,
+    "landed": null,
+    "listening": 794
+   }
+  ],
+  "syncs": 5,
+  "file": "export const message = 'v5';"
+ },
+ {
+  "setup": "node --watch, 26.11.1",
+  "round": 2,
+  "edits": [
+   {
+    "ms": 828,
+    "landed": null,
+    "listening": 816
+   },
+   {
+    "ms": 818,
+    "landed": null,
+    "listening": 801
+   },
+   {
+    "ms": 836,
+    "landed": null,
+    "listening": 815
+   },
+   {
+    "ms": 830,
+    "landed": null,
+    "listening": 813
+   },
+   {
+    "ms": 803,
+    "landed": null,
+    "listening": 796
+   }
+  ],
+  "syncs": 5,
+  "file": "export const message = 'v5';"
+ },
+ {
+  "setup": "node --watch, 26.11.1",
+  "round": 3,
+  "edits": [
+   {
+    "ms": 810,
+    "landed": null,
+    "listening": 798
+   },
+   {
+    "ms": 799,
+    "landed": null,
+    "listening": 788
+   },
+   {
+    "ms": 801,
+    "landed": null,
+    "listening": 785
+   },
+   {
+    "ms": 802,
+    "landed": null,
+    "listening": 792
+   },
+   {
+    "ms": 793,
+    "landed": null,
+    "listening": 787
+   }
+  ],
+  "syncs": 5,
+  "file": "export const message = 'v5';"
+ }
+]

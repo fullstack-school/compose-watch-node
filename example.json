@@ -1,0 +1,24 @@
+{
+  "name": "compose-watch-node",
+  "title": "Docker Compose watch synced the file, but Node never reloaded",
+  "article": "https://fullstack.school/docker-compose-watch/",
+  "proves": "Five ways Docker Compose watch goes quiet with a Node API, each reproduced and fixed as a test, with every reload timed against a bind mount.",
+  "measured": {
+    "on": "26 Dec 2026 · GitHub ubuntu-24.04 (image 20261129.29.1), AMD EPYC 7763, 4 vCPU · Docker Compose 5.8.1, Engine 28.0.4 · Node 24.24.0",
+    "items": [
+      {
+        "value": "1 of 5",
+        "label": "saves that node --watch caught in each round on Node 22.24.0, 24.22.3 and 26.10.0; all 5 on 24.23.0 and 26.11.1"
+      },
+      {
+        "value": "778 ms",
+        "label": "from save to new answer with sync and node --watch, median of 12, against 275 ms with a bind mount"
+      },
+      {
+        "value": "10.9 s",
+        "label": "per save with sync+restart and no init process, against 830 ms with init: true"
+      }
+    ]
+  },
+  "tryInXano": false
+}

@@ -1,0 +1,101 @@
+[
+ {
+  "setup": "sync+restart, 22.24.0",
+  "round": 1,
+  "edits": [
+   {
+    "ms": 807,
+    "landed": null,
+    "listening": 794
+   },
+   {
+    "ms": 792,
+    "landed": null,
+    "listening": 783
+   },
+   {
+    "ms": 805,
+    "landed": null,
+    "listening": 798
+   },
+   {
+    "ms": 798,
+    "landed": null,
+    "listening": 790
+   },
+   {
+    "ms": 792,
+    "landed": null,
+    "listening": 785
+   }
+  ],
+  "syncs": 5,
+  "file": "export const message = 'v5';"
+ },
+ {
+  "setup": "sync+restart, 22.24.0",
+  "round": 2,
+  "edits": [
+   {
+    "ms": 809,
+    "landed": null,
+    "listening": 798
+   },
+   {
+    "ms": 800,
+    "landed": null,
+    "listening": 791
+   },
+   {
+    "ms": 798,
+    "landed": null,
+    "listening": 787
+   },
+   {
+    "ms": 816,
+    "landed": null,
+    "listening": 805
+   },
+   {
+    "ms": 808,
+    "landed": null,
+    "listening": 798
+   }
+  ],
+  "syncs": 5,
+  "file": "export const message = 'v5';"
+ },
+ {
+  "setup": "sync+restart, 22.24.0",
+  "round": 3,
+  "edits": [
+   {
+    "ms": 804,
+    "landed": null,
+    "listening": 794
+   },
+   {
+    "ms": 807,
+    "landed": null,
+    "listening": 797
+   },
+   {
+    "ms": 812,
+    "landed": null,
+    "listening": 798
+   },
+   {
+    "ms": 805,
+    "landed": null,
+    "listening": 797
+   },
+   {
+    "ms": 816,
+    "landed": null,
+    "listening": 795
+   }
+  ],
+  "syncs": 5,
+  "file": "export const message = 'v5';"
+ }
+]

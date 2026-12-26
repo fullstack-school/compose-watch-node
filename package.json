@@ -1,0 +1,24 @@
+{
+  "name": "compose-watch-node",
+  "private": true,
+  "type": "module",
+  "description": "Docker Compose watch with a Node API: five ways it goes quiet, each reproduced and fixed as a test.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=24.7"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "lint": "biome check",
+    "format": "biome check --write",
+    "test:compose": "node --test --test-concurrency=1 test/compose/*.test.ts",
+    "check": "npm run typecheck && npm run lint && npm test",
+    "report": "node scripts/report.ts"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.10",
+    "@types/node": "24.19.4",
+    "typescript": "7.0.2"
+  }
+}

@@ -1,0 +1,307 @@
+[
+ {
+  "setup": "bind mount, node --watch",
+  "round": 1,
+  "edits": [
+   {
+    "ms": 270,
+    "landed": 116,
+    "listening": 265
+   },
+   {
+    "ms": 265,
+    "landed": 4,
+    "listening": 259
+   },
+   {
+    "ms": 267,
+    "landed": 4,
+    "listening": 259
+   },
+   {
+    "ms": 276,
+    "landed": 2,
+    "listening": 261
+   },
+   {
+    "ms": 276,
+    "landed": 1,
+    "listening": 264
+   },
+   {
+    "ms": 280,
+    "landed": 1,
+    "listening": 266
+   },
+   {
+    "ms": 277,
+    "landed": 3,
+    "listening": 265
+   },
+   {
+    "ms": 277,
+    "landed": 3,
+    "listening": 265
+   },
+   {
+    "ms": 278,
+    "landed": 3,
+    "listening": 268
+   },
+   {
+    "ms": 266,
+    "landed": 3,
+    "listening": 261
+   },
+   {
+    "ms": 267,
+    "landed": 4,
+    "listening": 262
+   },
+   {
+    "ms": 274,
+    "landed": 2,
+    "listening": 260
+   }
+  ],
+  "syncs": 0,
+  "file": "export const message = 'v12';"
+ },
+ {
+  "setup": "sync, node --watch",
+  "round": 1,
+  "edits": [
+   {
+    "ms": 779,
+    "landed": 508,
+    "listening": 772
+   },
+   {
+    "ms": 777,
+    "landed": 508,
+    "listening": 767
+   },
+   {
+    "ms": 773,
+    "landed": 506,
+    "listening": 766
+   },
+   {
+    "ms": 786,
+    "landed": 509,
+    "listening": 774
+   },
+   {
+    "ms": 778,
+    "landed": 509,
+    "listening": 765
+   },
+   {
+    "ms": 777,
+    "landed": 507,
+    "listening": 766
+   },
+   {
+    "ms": 775,
+    "landed": 504,
+    "listening": 766
+   },
+   {
+    "ms": 773,
+    "landed": 508,
+    "listening": 763
+   },
+   {
+    "ms": 780,
+    "landed": 507,
+    "listening": 767
+   },
+   {
+    "ms": 769,
+    "landed": 506,
+    "listening": 765
+   },
+   {
+    "ms": 780,
+    "landed": 507,
+    "listening": 771
+   },
+   {
+    "ms": 778,
+    "landed": 504,
+    "listening": 769
+   }
+  ],
+  "syncs": 12,
+  "file": "export const message = 'v12';"
+ },
+ {
+  "setup": "sync, nodemon",
+  "round": 1,
+  "edits": [
+   {
+    "ms": 601,
+    "landed": 507,
+    "listening": 588
+   },
+   {
+    "ms": 585,
+    "landed": 506,
+    "listening": 579
+   },
+   {
+    "ms": 581,
+    "landed": 508,
+    "listening": 575
+   },
+   {
+    "ms": 587,
+    "landed": 506,
+    "listening": 577
+   },
+   {
+    "ms": 592,
+    "landed": 504,
+    "listening": 579
+   },
+   {
+    "ms": 593,
+    "landed": 507,
+    "listening": 579
+   },
+   {
+    "ms": 587,
+    "landed": 506,
+    "listening": 577
+   },
+   {
+    "ms": 583,
+    "landed": 506,
+    "listening": 578
+   },
+   {
+    "ms": 588,
+    "landed": 506,
+    "listening": 579
+   },
+   {
+    "ms": 584,
+    "landed": 506,
+    "listening": 575
+   },
+   {
+    "ms": 587,
+    "landed": 507,
+    "listening": 576
+   },
+   {
+    "ms": 587,
+    "landed": 504,
+    "listening": 574
+   }
+  ],
+  "syncs": 12,
+  "file": "export const message = 'v12';"
+ },
+ {
+  "setup": "sync+restart, init: true",
+  "round": 1,
+  "edits": [
+   {
+    "ms": 823,
+    "landed": null,
+    "listening": 816
+   },
+   {
+    "ms": 831,
+    "landed": null,
+    "listening": 823
+   },
+   {
+    "ms": 815,
+    "landed": null,
+    "listening": 809
+   },
+   {
+    "ms": 836,
+    "landed": null,
+    "listening": 829
+   },
+   {
+    "ms": 840,
+    "landed": null,
+    "listening": 827
+   },
+   {
+    "ms": 834,
+    "landed": null,
+    "listening": 829
+   },
+   {
+    "ms": 836,
+    "landed": null,
+    "listening": 823
+   },
+   {
+    "ms": 823,
+    "landed": null,
+    "listening": 814
+   },
+   {
+    "ms": 828,
+    "landed": null,
+    "listening": 821
+   },
+   {
+    "ms": 825,
+    "landed": null,
+    "listening": 816
+   },
+   {
+    "ms": 827,
+    "landed": null,
+    "listening": 816
+   },
+   {
+    "ms": 843,
+    "landed": null,
+    "listening": 829
+   }
+  ],
+  "syncs": 12,
+  "file": "export const message = 'v12';"
+ },
+ {
+  "setup": "sync+restart, no init",
+  "round": 1,
+  "edits": [
+   {
+    "ms": 10897,
+    "landed": null,
+    "listening": 10891
+   },
+   {
+    "ms": 10906,
+    "landed": null,
+    "listening": 10895
+   },
+   {
+    "ms": 10924,
+    "landed": null,
+    "listening": 10913
+   },
+   {
+    "ms": 10919,
+    "landed": null,
+    "listening": 10913
+   },
+   {
+    "ms": 10941,
+    "landed": null,
+    "listening": 10927
+   }
+  ],
+  "syncs": 5,
+  "file": "export const message = 'v5';"
+ }
+]

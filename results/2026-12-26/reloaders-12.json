@@ -1,0 +1,101 @@
+[
+ {
+  "setup": "nodemon, 24.24.0",
+  "round": 1,
+  "edits": [
+   {
+    "ms": 586,
+    "landed": null,
+    "listening": 581
+   },
+   {
+    "ms": 580,
+    "landed": null,
+    "listening": 575
+   },
+   {
+    "ms": 588,
+    "landed": null,
+    "listening": 578
+   },
+   {
+    "ms": 587,
+    "landed": null,
+    "listening": 576
+   },
+   {
+    "ms": 586,
+    "landed": null,
+    "listening": 573
+   }
+  ],
+  "syncs": 5,
+  "file": "export const message = 'v5';"
+ },
+ {
+  "setup": "nodemon, 24.24.0",
+  "round": 2,
+  "edits": [
+   {
+    "ms": 597,
+    "landed": null,
+    "listening": 586
+   },
+   {
+    "ms": 589,
+    "landed": null,
+    "listening": 577
+   },
+   {
+    "ms": 588,
+    "landed": null,
+    "listening": 578
+   },
+   {
+    "ms": 584,
+    "landed": null,
+    "listening": 576
+   },
+   {
+    "ms": 588,
+    "landed": null,
+    "listening": 578
+   }
+  ],
+  "syncs": 5,
+  "file": "export const message = 'v5';"
+ },
+ {
+  "setup": "nodemon, 24.24.0",
+  "round": 3,
+  "edits": [
+   {
+    "ms": 601,
+    "landed": null,
+    "listening": 587
+   },
+   {
+    "ms": 580,
+    "landed": null,
+    "listening": 575
+   },
+   {
+    "ms": 590,
+    "landed": null,
+    "listening": 577
+   },
+   {
+    "ms": 593,
+    "landed": null,
+    "listening": 580
+   },
+   {
+    "ms": 588,
+    "landed": null,
+    "listening": 577
+   }
+  ],
+  "syncs": 5,
+  "file": "export const message = 'v5';"
+ }
+]

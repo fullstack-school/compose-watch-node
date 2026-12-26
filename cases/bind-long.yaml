@@ -1,0 +1,21 @@
+services:
+  api:
+    build:
+      context: .
+      dockerfile: ${DOCKERFILE:-Dockerfile}
+      args:
+        NODE_VERSION: ${NODE_VERSION:-24.24.0}
+    init: ${INIT:-true}
+    command: ${START:-node --watch src/server.js}
+    ports: ["${PORT:-3000}:3000"]
+    # #region long
+    volumes:
+      - type: bind
+        source: ./src
+        target: /app/src
+    # #endregion
+    develop:
+      watch:
+        - action: sync
+          path: ./src
+          target: /app/src

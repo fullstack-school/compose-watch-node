@@ -1,0 +1,12 @@
+services:
+  api:
+    build:
+      context: .
+      dockerfile: ${DOCKERFILE:-Dockerfile}
+      args:
+        NODE_VERSION: ${NODE_VERSION:-24.24.0}
+    init: ${INIT:-true}
+    command: ${START:-node --watch src/server.js}
+    ports: ["${PORT:-3000}:3000"]
+    volumes:
+      - ./src:/app/src
