@@ -50,3 +50,14 @@ test('--verbose names the ignored file', () =>
       assert.ok(lines.some((line) => line.includes('is matching ignore pattern')));
     },
   ));
+
+test('an exception after *.md lets the prompt through again', () => {
+  const dockerignore = 'node_modules\nwith-nanoid\n**/*.md\n!src/prompts/**\n';
+  return withLab({ compose: 'sync', dockerignore }, async (lab) => {
+    await lab.up();
+    assert.match((await lab.answer('/prompt')) ?? '', /v0/); // the image has it too
+    await lab.watch();
+    writeFileSync(lab.file('src/prompts/system.md'), 'You are a support assistant. v1\n');
+    assert.ok(await lab.waitFor('You are a support assistant. v1\n', 4000, '/prompt'));
+  });
+});

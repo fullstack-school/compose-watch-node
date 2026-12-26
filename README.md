@@ -99,9 +99,9 @@ On Node 22, use `command: node src/server.js` with `action: sync+restart`, and k
 
 ## What the tests prove
 
-- `test/compose/node-watch.test.ts`: Node 24.22.3 and 22.24.0 miss the second and third save, and Node 24.23.0 catches all three. The synced file has a new inode.
+- `test/compose/node-watch.test.ts`: Node 24.22.3 and 22.24.0 miss the second and third save, and Node 24.23.0 catches all three. The synced file has a new inode. Plain `tsx` under `sync+restart` catches all three.
 - `test/compose/bind-mount.test.ts`: a `sync` rule on a bind-mounted path is skipped with a warning, watch exits when it was the only rule, and the long volume syntax loops ([docker/compose#14654](https://github.com/docker/compose/issues/14654)).
-- `test/compose/ignore.test.ts`: an `ignore` pattern written from the project root matches nothing, and a `.dockerignore` pattern stops a sync with no message.
+- `test/compose/ignore.test.ts`: an `ignore` pattern written from the project root matches nothing, and a `.dockerignore` pattern stops a sync with no message until an exception follows it.
 - `test/compose/non-root.test.ts`: with root-owned source, an edit lands and a delete fails. With `COPY --chown`, both land.
 - `test/compose/package-json.test.ts`: syncing `package.json` leaves the module missing, and `rebuild` installs it.
 

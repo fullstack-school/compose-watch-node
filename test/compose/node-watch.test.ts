@@ -44,3 +44,9 @@ test('sync+restart reloads every time on Node 22.24.0', async () => {
   const result = await reloads({ node: '22.24.0', compose: 'sync-restart', start });
   assert.deepEqual(result.reloaded, [true, true, true]);
 });
+
+test('tsx without watch reloads every time under sync+restart', async () => {
+  const start = 'node_modules/.bin/tsx src/server.js';
+  const result = await reloads({ compose: 'sync-restart', start });
+  assert.deepEqual(result.reloaded, [true, true, true]);
+});
